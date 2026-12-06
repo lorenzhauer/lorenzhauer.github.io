@@ -1,21 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>M83 | Lorenz Hauer</title><link rel="stylesheet" href="../style.css"><script src="../script.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M83 | Lorenz Hauer</title>
+<meta name="description" content="Connecting the earliest stages of cluster evolution to the properties of their natal molecular clouds.">
+<meta name="theme-color" content="#060a13">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='8.5' fill='%23e3c48a'/%3E%3Cellipse cx='16' cy='16' rx='14.5' ry='5' fill='none' stroke='%23eef1f7' stroke-width='1.6' transform='rotate(-20 16 16)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300..700&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script src="../script.js" defer></script>
 </head>
 <body>
-<nav class="navbar"><div class="nav-container"><a href="../index.html" class="logo">LH<span>.</span></a><button class="menu-toggle" aria-label="Toggle navigation">☰</button><div class="nav-links"><a href="../index.html#about">About</a><a href="../index.html#research">Research</a><a href="../index.html#publications">Publications</a><a href="../index.html#cv">CV</a><a href="../index.html#contact">Contact</a></div></div></nav>
-<header class="detail-hero" style="background-image:url('../images/m83.jpg')"><div class="container"><div class="eyebrow">RESEARCH PROJECT 02 · JWST + ALMA</div><h1>Embedded Star Clusters and Molecular Clouds in M83</h1><p>Connecting the earliest stages of cluster evolution to the properties of their natal molecular clouds.</p></div></header>
-<section class="section"><div class="container detail-content">
-<div class="project-meta"><div class="meta-box"><strong>GALAXY</strong><span>M83 / NGC 5236</span></div><div class="meta-box"><strong>FACILITIES</strong><span>JWST · ALMA</span></div><div class="meta-box"><strong>TRACERS</strong><span>CO(2–1), IR, stellar clusters</span></div></div>
-<h2>Scientific motivation</h2><p>Young star clusters form within molecular clouds. However, the relationship between the properties of their natal gas reservoirs and the evolution of the stellar populations remains an important open question.</p><p>In particular, embedded clusters provide an opportunity to study star formation before stellar feedback has completely removed the surrounding molecular material. Comparing these populations with optically visible clusters can reveal how star-forming environments evolve.</p>
-<figure class="detail-figure"><img src="../images/m83.jpg" alt="M83 spiral galaxy"><figcaption>M83. Replace with an appropriate JWST or ALMA image.</figcaption></figure>
-<h2>Observations and methodology</h2><p>This project combines JWST observations of young star clusters with ALMA observations of molecular gas in the nearby spiral galaxy M83.</p><p>The analysis uses embedded and optically visible cluster populations to investigate the relationship between cluster age, molecular cloud properties, and star formation efficiency.</p><ul><li>JWST identification of embedded and optical clusters.</li><li>ALMA CO(2–1) molecular gas observations.</li><li>Association of young clusters with CO-bright structures.</li><li>Comparison of cluster ages and molecular gas properties.</li><li>Investigation of star formation efficiency and spatial offsets.</li></ul>
-<h2>Research questions</h2><p>The main questions include:</p><ul><li>How do embedded clusters relate to their natal molecular clouds?</li><li>Do clusters in more massive molecular structures exhibit different star formation efficiencies?</li><li>How does the spatial offset between clusters and molecular gas change with cluster age?</li><li>What can the transition from embedded to optical clusters tell us about cloud dispersal?</li></ul>
-<h2>Scientific significance</h2><p>By combining infrared cluster catalogues with molecular gas observations, this project aims to connect the earliest observable stages of stellar cluster evolution with the physical conditions of their birth environments.</p><p>This provides an observational perspective on the connection between molecular cloud evolution, stellar feedback, and the emergence of young stellar populations.</p>
-<h2>Figures and results</h2><p>This section can later include your CO maps, cluster-age distributions, SFE versus galactocentric radius plots, and cluster-to-cloud offset analysis.</p>
-<a href="../index.html#research" class="back-link">← Back to all research projects</a>
-</div></section>
-<footer><div class="container footer-inner"><span>© 2026 Lorenz Hauer</span><a href="../index.html">Home ↑</a></div></footer>
-</body></html>
+<header class="nav">
+  <div class="container">
+    <a href="../index.html" class="logo" aria-label="Lorenz Hauer, home"><span class="logo-mark" aria-hidden="true"></span>Lorenz Hauer</a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+    <nav class="nav-links" id="nav-links" aria-label="Main"><a href="../index.html">Home</a><a href="../research.html" aria-current="page">Research</a><a href="../publications.html">Publications</a><a href="../cv.html">CV</a><a href="../beyond.html">Beyond</a><a class="nav-cta" href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main id="top">
+<header class="project-hero">
+  <div class="container project-hero-grid">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../research.html">Research</a> / <span>M83</span></nav>
+      <div class="eyebrow">Research project 02 · JWST + ALMA</div>
+      <h1>Embedded Star Clusters and Molecular Clouds in M83</h1>
+      <p class="lead">Connecting the earliest stages of cluster evolution to the properties of their natal molecular clouds.</p>
+    </div>
+    <figure class="card hero-art">
+      <div class="art"><canvas data-art="m83" data-seed="83" aria-hidden="true"></canvas><img src="../images/m83.jpg" alt="M83 spiral galaxy" loading="lazy" onerror="this.remove()"></div>
+      <figcaption>M83. Replace with an appropriate JWST or ALMA image.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="container">
+  <div class="meta-grid"><div class="card meta"><b>Galaxy</b><span>M83 / NGC 5236</span></div><div class="card meta"><b>Facilities</b><span>JWST · ALMA</span></div><div class="card meta"><b>Tracers</b><span>CO(2–1), IR, stellar clusters</span></div></div>
+</section>
+
+<section class="container" data-tabs>
+  <div class="tabs" role="tablist" aria-label="Project sections" hidden><button class="tab" type="button" role="tab" id="tab-motivation" aria-controls="motivation" aria-selected="true">Motivation</button><button class="tab" type="button" role="tab" id="tab-methods" aria-controls="methods" aria-selected="false">Methods</button><button class="tab" type="button" role="tab" id="tab-questions" aria-controls="questions" aria-selected="false">Research questions</button><button class="tab" type="button" role="tab" id="tab-significance" aria-controls="significance" aria-selected="false">Significance</button><button class="tab" type="button" role="tab" id="tab-figures" aria-controls="figures" aria-selected="false">Figures & results</button></div>
+<section class="panel prose" id="motivation" role="tabpanel" aria-labelledby="tab-motivation" tabindex="0">
+<h2>Scientific motivation</h2>
+<p>Young star clusters form within molecular clouds. However, the relationship between the properties of their natal gas reservoirs and the evolution of the stellar populations remains an important open question.</p>
+<p>In particular, embedded clusters provide an opportunity to study star formation before stellar feedback has completely removed the surrounding molecular material. Comparing these populations with optically visible clusters can reveal how star-forming environments evolve.</p>
+</section>
+<section class="panel prose" id="methods" role="tabpanel" aria-labelledby="tab-methods" tabindex="0">
+<h2>Observations and methodology</h2>
+<p>This project combines JWST observations of young star clusters with ALMA observations of molecular gas in the nearby spiral galaxy M83.</p>
+<p>The analysis uses embedded and optically visible cluster populations to investigate the relationship between cluster age, molecular cloud properties, and star formation efficiency.</p>
+<ul><li>JWST identification of embedded and optical clusters.</li><li>ALMA CO(2–1) molecular gas observations.</li><li>Association of young clusters with CO-bright structures.</li><li>Comparison of cluster ages and molecular gas properties.</li><li>Investigation of star formation efficiency and spatial offsets.</li></ul>
+</section>
+<section class="panel prose" id="questions" role="tabpanel" aria-labelledby="tab-questions" tabindex="0">
+<h2>Research questions</h2>
+<p>The main questions include:</p>
+<ul><li>How do embedded clusters relate to their natal molecular clouds?</li><li>Do clusters in more massive molecular structures exhibit different star formation efficiencies?</li><li>How does the spatial offset between clusters and molecular gas change with cluster age?</li><li>What can the transition from embedded to optical clusters tell us about cloud dispersal?</li></ul>
+</section>
+<section class="panel prose" id="significance" role="tabpanel" aria-labelledby="tab-significance" tabindex="0">
+<h2>Scientific significance</h2>
+<p>By combining infrared cluster catalogues with molecular gas observations, this project aims to connect the earliest observable stages of stellar cluster evolution with the physical conditions of their birth environments.</p>
+<p>This provides an observational perspective on the connection between molecular cloud evolution, stellar feedback, and the emergence of young stellar populations.</p>
+</section>
+<section class="panel prose" id="figures" role="tabpanel" aria-labelledby="tab-figures" tabindex="0">
+<h2>Figures and results</h2>
+<p>This section can later include your CO maps, cluster-age distributions, SFE versus galactocentric radius plots, and cluster-to-cloud offset analysis.</p>
+</section>
+  <nav class="pager" aria-label="More projects">
+    <a class="card" href="ngc4254.html"><small>← Previous project</small><strong>Dense Gas Lifetimes in NGC 4254</strong></a>
+    <a class="card next" href="orion.html"><small>Next project →</small><strong>Dense Gas and Fibres in Orion A</strong></a>
+  </nav>
+</section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="card contact-band">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h2>Let's connect<span class="gold">.</span></h2>
+        <p>Interested in my research, scientific collaborations, or simply want to get in touch?</p>
+      </div>
+      <div class="contact-actions">
+        <a href="mailto:YOUR.EMAIL@su.se" class="btn btn-gold">Get in touch <span aria-hidden="true">→</span></a>
+        <div class="socials"><a href="https://orcid.org/" target="_blank" rel="noopener">ORCID</a><a href="https://ui.adsabs.harvard.edu/" target="_blank" rel="noopener">NASA ADS</a><a href="https://github.com/lorenzhauer" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Lorenz Hauer</span><span>Built in Stockholm, Sweden.</span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+</body>
+</html>

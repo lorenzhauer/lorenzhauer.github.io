@@ -2,117 +2,135 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lorenz Hauer | Astrophysics</title>
 <meta name="description" content="Personal research portfolio of Lorenz Hauer, astrophysics researcher at Stockholm University. Star formation, molecular clouds and the interstellar medium.">
+<meta name="theme-color" content="#060a13">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='8.5' fill='%23e3c48a'/%3E%3Cellipse cx='16' cy='16' rx='14.5' ry='5' fill='none' stroke='%23eef1f7' stroke-width='1.6' transform='rotate(-20 16 16)'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300..700&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
 </head>
 <body>
-<nav class="navbar">
-    <div class="nav-container">
-        <a href="index.html" class="logo">LH<span>.</span></a>
-        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
-        <div class="nav-links">
-            <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#cv">CV</a><a href="#beyond">Beyond Research</a><a href="#contact">Contact</a>
-        </div>
-    </div>
-</nav>
-<header class="hero" id="home">
-    <div class="hero-overlay"></div>
-    <div class="container hero-content">
-        <div class="eyebrow">ASTROPHYSICS · STAR FORMATION · ISM</div>
-        <h1>Lorenz<br><span>Hauer</span></h1>
-        <div class="hero-line"></div>
-        <p class="hero-description">Exploring how stars form, how molecular clouds evolve, and how stellar feedback shapes the interstellar medium.</p>
-        <div class="hero-meta"><span>Astrophysics Researcher</span><span class="dot"></span><span>Stockholm University, Sweden</span></div>
-        <div class="hero-buttons">
-            <a href="#research" class="button button-gold">Explore Research</a>
-            <a href="files/cv.pdf" target="_blank" class="button button-outline">Curriculum Vitae ↗</a>
-        </div>
-    </div>
-    <div class="hero-bottom"><span>STOCKHOLM · SWEDEN</span><a href="#about">SCROLL TO EXPLORE ↓</a></div>
+<header class="nav">
+  <div class="container">
+    <a href="index.html" class="logo" aria-label="Lorenz Hauer, home"><span class="logo-mark" aria-hidden="true"></span>Lorenz Hauer</a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+    <nav class="nav-links" id="nav-links" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="cv.html">CV</a><a href="beyond.html">Beyond</a><a class="nav-cta" href="#contact">Contact</a></nav>
+  </div>
 </header>
-<section class="section" id="about">
-<div class="container">
-    <div class="section-heading"><div class="section-number">01 / ABOUT</div><h2>About me<span>.</span></h2></div>
-    <div class="about-grid">
-        <div class="about-image"><img src="images/profile.jpg" alt="Portrait of Lorenz Hauer"><div class="image-caption">LORENZ HAUER · ASTROPHYSICS</div></div>
-        <div class="about-content">
-            <p class="large-text">Trying to understand how stars and planetary systems emerge from the complex environment of the interstellar medium.</p>
-            <p>I am an astrophysics researcher based at Stockholm University, Sweden. My scientific interests lie in star formation, molecular clouds, and the physical processes governing the evolution of the interstellar medium.</p>
-            <p>I am particularly interested in the connection between the initial conditions of molecular clouds and the properties of the stellar populations they eventually produce. Understanding these connections requires studying star formation across different spatial and temporal scales.</p>
-            <p>My work combines observational astronomy, multi-wavelength datasets, statistical techniques, and physical modelling.</p>
-            <div class="research-tags"><span>Star Formation</span><span>Molecular Clouds</span><span>ISM</span><span>ALMA</span><span>JWST</span><span>Stellar Feedback</span></div>
-            <a href="#cv" class="text-link">More about my background →</a>
-        </div>
+
+<main id="top">
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Astrophysics · Star formation · ISM</div>
+      <h1>Lorenz <em>Hauer</em></h1>
+      <p class="lead">Exploring how stars form, how molecular clouds evolve, and how stellar feedback shapes the interstellar medium.</p>
+      <div class="chips"><span class="chip gold">Astrophysics Researcher</span><span class="chip">Stockholm University, Sweden</span></div>
+      <div class="hero-actions">
+        <a href="research.html" class="btn btn-gold">Explore research <span aria-hidden="true">→</span></a>
+        <a href="files/cv.pdf" target="_blank" rel="noopener" class="btn btn-ghost">Curriculum Vitae ↗</a>
+      </div>
     </div>
-</div>
-</section>
-<section class="section section-dark" id="research">
-<div class="container">
-    <div class="section-heading"><div class="section-number">02 / RESEARCH</div><h2>Research projects<span>.</span></h2><p>Investigating the lifecycle of molecular clouds and the physical processes driving star formation.</p></div>
-    <div class="project-grid">
-        <article class="project-card"><a href="projects/ngc4254.html"><div class="project-image"><img src="images/ngc4254.jpg" alt="NGC 4254 spiral galaxy"><span class="project-index">01</span></div></a><div class="project-info"><div class="project-category">ALMA · DENSE GAS · FEEDBACK</div><h3>Dense Gas Lifetimes in NGC 4254</h3><p>Investigating the lifecycle of dense molecular gas and its relationship with massive star formation and stellar feedback.</p><a href="projects/ngc4254.html" class="text-link">Explore project →</a></div></article>
-        <article class="project-card"><a href="projects/m83.html"><div class="project-image"><img src="images/m83.jpg" alt="M83 spiral galaxy"><span class="project-index">02</span></div></a><div class="project-info"><div class="project-category">JWST · ALMA · STAR CLUSTERS</div><h3>Embedded Star Clusters in M83</h3><p>Connecting young embedded star clusters to their natal molecular clouds using JWST and ALMA observations.</p><a href="projects/m83.html" class="text-link">Explore project →</a></div></article>
-        <article class="project-card"><a href="projects/orion.html"><div class="project-image"><img src="images/orion.jpg" alt="Orion A molecular cloud"><span class="project-index">03</span></div></a><div class="project-info"><div class="project-category">ALMA · MOLECULAR GAS · FILAMENTS</div><h3>Dense Gas and Fibres in Orion A</h3><p>Studying the physical conditions and filamentary structure of molecular gas in the OMC-2 region.</p><a href="projects/orion.html" class="text-link">Explore project →</a></div></article>
+    <div class="portrait" aria-hidden="true">
+      <div class="orbit"></div><div class="orbit two"></div>
+      <div class="portrait-frame"><span class="monogram">LH</span><img src="images/profile.jpg" alt="" onerror="this.remove()"></div>
     </div>
-</div>
+  </div>
 </section>
+
 <section class="section">
-<div class="container">
-    <div class="section-heading"><div class="section-number">03 / SCIENCE</div><h2>Scientific interests<span>.</span></h2></div>
-    <div class="interest-grid">
-        <div class="interest"><span class="interest-number">01</span><h3>Star Formation</h3><p>Understanding the timescales, efficiencies, and physical processes involved in the formation of stars.</p></div>
-        <div class="interest"><span class="interest-number">02</span><h3>Molecular Clouds</h3><p>Exploring the structure, evolution, and physical conditions of the molecular gas reservoir.</p></div>
-        <div class="interest"><span class="interest-number">03</span><h3>Stellar Feedback</h3><p>Investigating how young stars influence and eventually disperse their surrounding birth clouds.</p></div>
-        <div class="interest"><span class="interest-number">04</span><h3>Multi-wavelength Astronomy</h3><p>Combining observations from ALMA, JWST, MUSE, and other facilities to study star-forming environments.</p></div>
+  <div class="container">
+    <div class="card about">
+      <div>
+        <div class="eyebrow">About me</div>
+        <p class="quote-lg">Trying to understand how stars and planetary systems emerge from the complex environment of the interstellar medium.</p>
+        <div class="chips"><span class="chip">Star Formation</span><span class="chip">Molecular Clouds</span><span class="chip">ISM</span><span class="chip">ALMA</span><span class="chip">JWST</span><span class="chip">Stellar Feedback</span></div>
+      </div>
+      <div class="about-text">
+        <p>I am an astrophysics researcher based at Stockholm University, Sweden. My scientific interests lie in star formation, molecular clouds, and the physical processes governing the evolution of the interstellar medium.</p>
+        <p>I am particularly interested in the connection between the initial conditions of molecular clouds and the properties of the stellar populations they eventually produce. Understanding these connections requires studying star formation across different spatial and temporal scales.</p>
+        <p>My work combines observational astronomy, multi-wavelength datasets, statistical techniques, and physical modelling.</p>
+        <a href="cv.html" class="text-link">More about my background <span aria-hidden="true">→</span></a>
+      </div>
     </div>
-</div>
+  </div>
 </section>
-<section class="section section-dark" id="publications">
-<div class="container">
-    <div class="section-heading"><div class="section-number">04 / PUBLICATIONS</div><h2>Scientific output<span>.</span></h2><p>Publications, research contributions, and ongoing scientific work.</p></div>
-    <div class="publication-item"><div class="publication-year">2026</div><div class="publication-details"><h3>Dense gas lifetimes and stellar feedback in NGC 4254</h3><p>Lorenz Hauer et al. · Manuscript / publication status to be updated.</p><span class="publication-status">Update with final bibliographic information</span></div><a href="https://ui.adsabs.harvard.edu/" target="_blank" class="publication-arrow">↗</a></div>
-    <div class="publication-note">For a complete and up-to-date publication record, visit my <a href="https://ui.adsabs.harvard.edu/" target="_blank">NASA ADS profile</a>.</div>
-</div>
-</section>
-<section class="section" id="cv">
-<div class="container">
-    <div class="section-heading"><div class="section-number">05 / CURRICULUM VITAE</div><h2>Academic background<span>.</span></h2></div>
-    <div class="cv-layout">
-        <div class="timeline">
-            <div class="timeline-item"><span class="timeline-date">2026 – Present</span><h3>Research at Stockholm University</h3><p>Stockholm, Sweden</p></div>
-            <div class="timeline-item"><span class="timeline-date">2024 – 2026</span><h3>MSc Astronomy</h3><p>University of Vienna, Austria</p></div>
-            <div class="timeline-item"><span class="timeline-date">2021 – 2024</span><h3>BSc Astronomy</h3><p>University of Vienna, Austria</p></div>
-            <div class="timeline-item"><span class="timeline-date">Research Experience</span><h3>ESO Research Internship</h3><p>Six-week research internship in astrophysics.</p></div>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Explore</h2></div>
+    <div class="bento">
+      <div class="card b-research">
+        <div class="eyebrow">Research</div>
+        <h3>Research projects</h3>
+        <p>Investigating the lifecycle of molecular clouds and the physical processes driving star formation.</p>
+        <div class="mini-projects">
+        <a class="mini-project" href="projects/ngc4254.html">
+          <div class="thumb"><canvas data-art="ngc4254" data-seed="4254" aria-hidden="true"></canvas><img src="images/ngc4254.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <span><strong>Dense Gas Lifetimes in NGC 4254</strong><small>ALMA · Dense gas · Feedback</small></span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="mini-project" href="projects/m83.html">
+          <div class="thumb"><canvas data-art="m83" data-seed="83" aria-hidden="true"></canvas><img src="images/m83.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <span><strong>Embedded Star Clusters in M83</strong><small>JWST · ALMA · Star clusters</small></span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="mini-project" href="projects/orion.html">
+          <div class="thumb"><canvas data-art="orion" data-seed="1976" aria-hidden="true"></canvas><img src="images/orion.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <span><strong>Dense Gas and Fibres in Orion A</strong><small>ALMA · Molecular gas · Filaments</small></span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
         </div>
-        <div class="cv-download"><div class="cv-icon">CV</div><h3>Curriculum Vitae</h3><p>A detailed overview of my education, research experience, technical skills, and scientific contributions.</p><a href="files/cv.pdf" target="_blank" class="button button-gold">View CV ↗</a><a href="files/cv.pdf" download class="download-link">Download PDF ↓</a></div>
+        <a href="research.html" class="go">All research &amp; interests <span aria-hidden="true">→</span></a>
+      </div>
+      <a class="card b-pubs" href="publications.html">
+        <div class="eyebrow">Publications</div>
+        <h3>Scientific output</h3>
+        <div class="latest"><b>2026</b><p>Dense gas lifetimes and stellar feedback in NGC 4254</p></div>
+        <span class="go">All publications <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="card b-cv" href="cv.html">
+        <div class="eyebrow">CV</div>
+        <h3>Academic background</h3>
+        <ul class="mini-timeline">
+          <li><b>2026 – now</b><span>Stockholm University</span></li>
+          <li><b>2024 – 2026</b><span>MSc Astronomy, Vienna</span></li>
+          <li><b>2021 – 2024</b><span>BSc Astronomy, Vienna</span></li>
+        </ul>
+        <span class="go">Full CV <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="card b-beyond" href="beyond.html">
+        <div class="bg-art" aria-hidden="true"><canvas data-art="milkyway" data-seed="7"></canvas></div>
+        <div class="eyebrow">Beyond research</div>
+        <h3>Beyond the universe</h3>
+        <p>Exploring the world, both through a telescope and on the ground.</p>
+        <div class="chips"><span class="chip">Astrophotography</span><span class="chip">Travelling</span><span class="chip">Hiking</span></div>
+        <span class="go">Take a look <span aria-hidden="true">→</span></span>
+      </a>
     </div>
-</div>
+  </div>
 </section>
-<section class="section section-dark" id="beyond">
-<div class="container">
-    <div class="section-heading"><div class="section-number">06 / BEYOND RESEARCH</div><h2>Beyond the universe<span>.</span></h2><p>Exploring the world, both through a telescope and on the ground.</p></div>
-    <div class="hobby-grid">
-        <a href="#astrophotography" class="hobby-card"><img src="images/milky-way.jpg" alt="Milky Way astrophotography"><div class="hobby-overlay"><span>01 / NIGHT SKY</span><h3>Astrophotography</h3><p>Capturing the beauty of the night sky.</p></div></a>
-        <a href="#travel" class="hobby-card"><img src="images/travel.jpg" alt="Travel landscape"><div class="hobby-overlay"><span>02 / EXPLORATION</span><h3>Travelling</h3><p>Discovering new places and cultures.</p></div></a>
-        <a href="#hiking" class="hobby-card"><img src="images/hiking.jpg" alt="Mountain hiking landscape"><div class="hobby-overlay"><span>03 / OUTDOORS</span><h3>Hiking</h3><p>Exploring landscapes on foot.</p></div></a>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="card contact-band">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h2>Let's connect<span class="gold">.</span></h2>
+        <p>Interested in my research, scientific collaborations, or simply want to get in touch?</p>
+      </div>
+      <div class="contact-actions">
+        <a href="mailto:YOUR.EMAIL@su.se" class="btn btn-gold">Get in touch <span aria-hidden="true">→</span></a>
+        <div class="socials"><a href="https://orcid.org/" target="_blank" rel="noopener">ORCID</a><a href="https://ui.adsabs.harvard.edu/" target="_blank" rel="noopener">NASA ADS</a><a href="https://github.com/lorenzhauer" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div>
+      </div>
     </div>
-    <div class="personal-note"><p>There is something special about looking at the night sky, whether through a telescope or from the top of a mountain.</p></div>
-</div>
-</section>
-<section class="section" id="contact">
-<div class="container"><div class="contact-content">
-    <div class="section-number">07 / CONTACT</div><h2>Let's connect<span>.</span></h2>
-    <p>Interested in my research, scientific collaborations, or simply want to get in touch?</p>
-    <a href="mailto:YOUR.EMAIL@su.se" class="button button-gold">Get in touch →</a>
-    <div class="social-links"><a href="https://orcid.org/">ORCID</a><a href="https://ui.adsabs.harvard.edu/">NASA ADS</a><a href="https://github.com/">GitHub</a><a href="https://www.linkedin.com/">LinkedIn</a></div>
-</div></div>
-</section>
-<footer><div class="container footer-inner"><span>© 2026 Lorenz Hauer</span><span>Built in Stockholm, Sweden.</span><a href="#home">Back to top ↑</a></div></footer>
+    <div class="footer-bottom"><span>© 2026 Lorenz Hauer</span><span>Built in Stockholm, Sweden.</span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
 </body>
 </html>

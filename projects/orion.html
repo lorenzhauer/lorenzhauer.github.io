@@ -1,21 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Orion A | Lorenz Hauer</title><link rel="stylesheet" href="../style.css"><script src="../script.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orion A | Lorenz Hauer</title>
+<meta name="description" content="Investigating the physical conditions and filamentary structure of the OMC-2 region.">
+<meta name="theme-color" content="#060a13">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='8.5' fill='%23e3c48a'/%3E%3Cellipse cx='16' cy='16' rx='14.5' ry='5' fill='none' stroke='%23eef1f7' stroke-width='1.6' transform='rotate(-20 16 16)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300..700&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script src="../script.js" defer></script>
 </head>
 <body>
-<nav class="navbar"><div class="nav-container"><a href="../index.html" class="logo">LH<span>.</span></a><button class="menu-toggle" aria-label="Toggle navigation">☰</button><div class="nav-links"><a href="../index.html#about">About</a><a href="../index.html#research">Research</a><a href="../index.html#publications">Publications</a><a href="../index.html#cv">CV</a><a href="../index.html#contact">Contact</a></div></div></nav>
-<header class="detail-hero" style="background-image:url('../images/orion.jpg')"><div class="container"><div class="eyebrow">RESEARCH PROJECT 03 · ALMA</div><h1>Molecular Gas Structure and Star Formation in Orion A</h1><p>Investigating the physical conditions and filamentary structure of the OMC-2 region.</p></div></header>
-<section class="section"><div class="container detail-content">
-<div class="project-meta"><div class="meta-box"><strong>REGION</strong><span>Orion A / OMC-2</span></div><div class="meta-box"><strong>FACILITY</strong><span>ALMA</span></div><div class="meta-box"><strong>METHODS</strong><span>LTE · RADEX · CASA</span></div></div>
-<h2>Scientific motivation</h2><p>The Orion A molecular cloud is one of the nearest and most intensively studied massive star-forming regions. Its proximity allows molecular structures to be investigated at relatively high physical resolution.</p><p>The OMC-2 region contains a complex network of molecular structures, including dense filaments and smaller-scale substructures. Understanding their physical properties is important for investigating the initial conditions of star formation.</p>
-<figure class="detail-figure"><img src="../images/orion.jpg" alt="Orion molecular cloud"><figcaption>Orion A / OMC-2. Replace with an appropriate ALMA image or molecular line map.</figcaption></figure>
-<h2>Observations and methodology</h2><p>This project uses ALMA observations in Band 3 and Band 6 to investigate the molecular gas in OMC-2.</p><p>The analysis combines observational imaging and molecular excitation modelling to constrain the physical conditions of the gas.</p><ul><li>ALMA Band 3 and Band 6 observations.</li><li>Data reduction and imaging using CASA.</li><li>Local thermodynamic equilibrium analysis.</li><li>Non-LTE radiative transfer modelling with RADEX.</li><li>Investigation of molecular fibres and dense gas structures.</li></ul>
-<h2>Research objectives</h2><p>The main objective is to understand the physical conditions associated with different molecular structures and their potential connection to ongoing star formation.</p><p>By studying the molecular gas at different frequencies, the project aims to investigate the relationship between gas excitation, density, temperature, and morphology.</p>
-<h2>Scientific context</h2><p>The results can contribute to our understanding of how molecular cloud substructure relates to the formation of dense cores and young stellar objects, and how the internal structure of molecular clouds influences star formation.</p>
-<h2>Figures and results</h2><p>Add ALMA integrated intensity maps, spectra, line-ratio maps, RADEX modelling results, and relevant morphological comparisons here.</p>
-<a href="../index.html#research" class="back-link">← Back to all research projects</a>
-</div></section>
-<footer><div class="container footer-inner"><span>© 2026 Lorenz Hauer</span><a href="../index.html">Home ↑</a></div></footer>
-</body></html>
+<header class="nav">
+  <div class="container">
+    <a href="../index.html" class="logo" aria-label="Lorenz Hauer, home"><span class="logo-mark" aria-hidden="true"></span>Lorenz Hauer</a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+    <nav class="nav-links" id="nav-links" aria-label="Main"><a href="../index.html">Home</a><a href="../research.html" aria-current="page">Research</a><a href="../publications.html">Publications</a><a href="../cv.html">CV</a><a href="../beyond.html">Beyond</a><a class="nav-cta" href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main id="top">
+<header class="project-hero">
+  <div class="container project-hero-grid">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../research.html">Research</a> / <span>Orion A</span></nav>
+      <div class="eyebrow">Research project 03 · ALMA</div>
+      <h1>Molecular Gas Structure and Star Formation in Orion A</h1>
+      <p class="lead">Investigating the physical conditions and filamentary structure of the OMC-2 region.</p>
+    </div>
+    <figure class="card hero-art">
+      <div class="art"><canvas data-art="orion" data-seed="1976" aria-hidden="true"></canvas><img src="../images/orion.jpg" alt="Orion molecular cloud" loading="lazy" onerror="this.remove()"></div>
+      <figcaption>Orion A / OMC-2. Replace with an appropriate ALMA image or molecular line map.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="container">
+  <div class="meta-grid"><div class="card meta"><b>Region</b><span>Orion A / OMC-2</span></div><div class="card meta"><b>Facility</b><span>ALMA</span></div><div class="card meta"><b>Methods</b><span>LTE · RADEX · CASA</span></div></div>
+</section>
+
+<section class="container" data-tabs>
+  <div class="tabs" role="tablist" aria-label="Project sections" hidden><button class="tab" type="button" role="tab" id="tab-motivation" aria-controls="motivation" aria-selected="true">Motivation</button><button class="tab" type="button" role="tab" id="tab-methods" aria-controls="methods" aria-selected="false">Methods</button><button class="tab" type="button" role="tab" id="tab-objectives" aria-controls="objectives" aria-selected="false">Objectives</button><button class="tab" type="button" role="tab" id="tab-context" aria-controls="context" aria-selected="false">Context</button><button class="tab" type="button" role="tab" id="tab-figures" aria-controls="figures" aria-selected="false">Figures & results</button></div>
+<section class="panel prose" id="motivation" role="tabpanel" aria-labelledby="tab-motivation" tabindex="0">
+<h2>Scientific motivation</h2>
+<p>The Orion A molecular cloud is one of the nearest and most intensively studied massive star-forming regions. Its proximity allows molecular structures to be investigated at relatively high physical resolution.</p>
+<p>The OMC-2 region contains a complex network of molecular structures, including dense filaments and smaller-scale substructures. Understanding their physical properties is important for investigating the initial conditions of star formation.</p>
+</section>
+<section class="panel prose" id="methods" role="tabpanel" aria-labelledby="tab-methods" tabindex="0">
+<h2>Observations and methodology</h2>
+<p>This project uses ALMA observations in Band 3 and Band 6 to investigate the molecular gas in OMC-2.</p>
+<p>The analysis combines observational imaging and molecular excitation modelling to constrain the physical conditions of the gas.</p>
+<ul><li>ALMA Band 3 and Band 6 observations.</li><li>Data reduction and imaging using CASA.</li><li>Local thermodynamic equilibrium analysis.</li><li>Non-LTE radiative transfer modelling with RADEX.</li><li>Investigation of molecular fibres and dense gas structures.</li></ul>
+</section>
+<section class="panel prose" id="objectives" role="tabpanel" aria-labelledby="tab-objectives" tabindex="0">
+<h2>Research objectives</h2>
+<p>The main objective is to understand the physical conditions associated with different molecular structures and their potential connection to ongoing star formation.</p>
+<p>By studying the molecular gas at different frequencies, the project aims to investigate the relationship between gas excitation, density, temperature, and morphology.</p>
+</section>
+<section class="panel prose" id="context" role="tabpanel" aria-labelledby="tab-context" tabindex="0">
+<h2>Scientific context</h2>
+<p>The results can contribute to our understanding of how molecular cloud substructure relates to the formation of dense cores and young stellar objects, and how the internal structure of molecular clouds influences star formation.</p>
+</section>
+<section class="panel prose" id="figures" role="tabpanel" aria-labelledby="tab-figures" tabindex="0">
+<h2>Figures and results</h2>
+<p>Add ALMA integrated intensity maps, spectra, line-ratio maps, RADEX modelling results, and relevant morphological comparisons here.</p>
+</section>
+  <nav class="pager" aria-label="More projects">
+    <a class="card" href="m83.html"><small>← Previous project</small><strong>Embedded Star Clusters in M83</strong></a>
+    <a class="card next" href="ngc4254.html"><small>Next project →</small><strong>Dense Gas Lifetimes in NGC 4254</strong></a>
+  </nav>
+</section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="card contact-band">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h2>Let's connect<span class="gold">.</span></h2>
+        <p>Interested in my research, scientific collaborations, or simply want to get in touch?</p>
+      </div>
+      <div class="contact-actions">
+        <a href="mailto:YOUR.EMAIL@su.se" class="btn btn-gold">Get in touch <span aria-hidden="true">→</span></a>
+        <div class="socials"><a href="https://orcid.org/" target="_blank" rel="noopener">ORCID</a><a href="https://ui.adsabs.harvard.edu/" target="_blank" rel="noopener">NASA ADS</a><a href="https://github.com/lorenzhauer" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Lorenz Hauer</span><span>Built in Stockholm, Sweden.</span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+</body>
+</html>
