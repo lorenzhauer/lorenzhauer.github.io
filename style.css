@@ -596,3 +596,29 @@ a.card:hover .art canvas, a.card:hover .art img { transform: scale(1.045); }
     .pager a.next { text-align: left; align-items: flex-start; }
     .footer-bottom { flex-direction: column; }
 }
+
+
+
+
+.cv-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+.cv-main .timeline-card h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-family: 'Fraunces', serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  .cv-main {
+    gap: 1rem;
+  }
+}
+
